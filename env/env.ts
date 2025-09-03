@@ -1,0 +1,2 @@
+export const REACT_NATIVE_SUPABASE_URL = 'https://bfggcozrwmseyttdzrto.supabase.co';
+export const SUPABASE_ANON_PUBLIC = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImJmZ2djb3pyd21zZXl0dGR6cnRvIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTY4Mjk0NjUsImV4cCI6MjA3MjQwNTQ2NX0.BvIA-cjblXtHYArSXhFv3RNJyP1cGJaPC94BRWAk7rI';
