@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "286125961048",
+    "project_id": "anyatracker-c2eb7",
+    "storage_bucket": "anyatracker-c2eb7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:286125961048:android:64b159d2bcb3dc076d3f2d",
+        "android_client_info": {
+          "package_name": "com.min.anyatracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyALer0j9Cab2RTlDT2TCZljwKxAWQc64dE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
